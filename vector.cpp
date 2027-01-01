@@ -8,4 +8,6 @@ int main(void) {
     cout << "elements before pushback are = ";
     for(int value : vec ){ 
         cout << value << " ";
-   
+    }
+    return 0;
+}
